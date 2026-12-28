@@ -1,0 +1,24 @@
+# Entorno virtual
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Archivos privados
+.env
+.env.*
+
+# Resultados temporales de Allure
+allure-results/
+allure-report/
+
+# Archivos temporales
+*.log
+.DS_Store
+Thumbs.db
+
+# Evidencias temporales
+*.tmp
